@@ -2497,7 +2497,7 @@ input[type='text'] {
 /* Hover hints (ui/App.tsx Hint): a small panel with a pointer, over everything. */
 .hint {
   position: fixed;
-  z-index: 60;
+  z-index: 9001; /* over the scrollbars scrollbars.ts draws (9000) */
   transform: translate(-50%, -100%);
   max-width: min(260px, 80vw);
   padding: 5px 10px;

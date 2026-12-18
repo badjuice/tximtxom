@@ -21,6 +21,13 @@ const r = (en: string, pt: string) => ({ kind: 'removed' as const, en, pt });
 
 export const CHANGELOG: Release[] = [
   {
+    version: '0.69.4',
+    date: '2026-12-18',
+    items: [
+      f('Shop: the hint over a price no longer hides under the scrollbar.', 'Loja: a dica sobre um preço já não fica por baixo da barra de deslocamento.'),
+    ],
+  },
+  {
     version: '0.69.3',
     date: '2026-11-11',
     items: [
