@@ -8,7 +8,11 @@
 
 A card game for 2 to 4 players in the browser. Group your 7 cards into pairs, trios, quads and straights; ungrouped cards count as points, and the lowest total wins.
 
-Can be played here: https://badjuice.github.io/tximtxom/
+<p align="center">
+  <img src="docs/menu.jpg" width="420" alt="Main menu">
+  &nbsp;
+  <img src="docs/game.jpg" width="420" alt="A round against bots">
+</p>
 
 Rules: [docs/RULES.md](docs/RULES.md) · Changes: [CHANGELOG.md](CHANGELOG.md)
 
@@ -36,7 +40,5 @@ The room creator's browser hosts the game; other players connect to it over WebR
 | Testing | Playtested the game | the.red_angel |  |
 | Inspiration | [Odj c*](https://www.odjcu.com/), the game that inspired this one | [nevesfred](https://github.com/nevesfred) |  |
 | Inspiration | [Balatro](https://www.playbalatro.com): the look, the editions and the "Nope!" | LocalThunk |  |
-
-The alternative fonts are picked in Settings > Style; details in `packages/client/public/assets/fonts/README.md`. `npm run assets` rebuilds the Kenney art and sounds from the packs unzipped in `.cache/kenney/<pack>/`.
 
 Made by [badjuice](https://github.com/badjuice).
